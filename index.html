@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="id" data-tone="dark">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#050913">
+  <title>NeXa — Intelligence, Elevated.</title>
+  <meta name="description" content="Kenali NeXa, asisten AI personal. Jelajahi contoh chat dan ringkas catatan di perangkatmu tanpa akun.">
+  <meta property="og:title" content="NeXa — Intelligence, Elevated.">
+  <meta property="og:type" content="website">
+  <meta property="og:description" content="Coba percakapan NeXa dan ringkas catatan di perangkatmu.">
+  <link rel="preload" href="assets/orbit.webp" as="image" fetchpriority="high">
+  <link rel="icon" href="assets/nexa.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/shell.js" defer></script>
+  <script src="assets/demo.js" defer></script>
+</head>
+<body id="beranda" data-view="home">
+  <a class="skip" href="#main" data-en="Skip to content">Lewati navigasi</a>
+  <svg width="0" height="0" class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <symbol id="i-next" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+      <symbol id="i-prev" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+      <symbol id="i-forward" viewBox="0 0 24 24"><path d="M3.5 12h17M14 5.5l6.5 6.5-6.5 6.5"/></symbol>
+      <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v16m-6-6 6 6 6-6"/></symbol>
+      <symbol id="i-open" viewBox="0 0 24 24"><path d="M5.5 18.5l13-13m-11 0h11v11"/></symbol>
+      <symbol id="i-expand" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 7h18M3 17h18"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+      <symbol id="i-spark" viewBox="0 0 24 24"><path d="M9.5 4.5C10.3 10.6 11 12 17 13c-6 1-6.7 2.4-7.5 8.5C8.5 15.4 8 14 2 13c6-1 6.5-2.4 7.5-8.5ZM18.5 2v6M15.5 5h6"/></symbol>
+      <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.3"/><path d="M12 1.5v2.2M12 20.3v2.2M1.5 12h2.2M20.3 12h2.2M4.6 4.6l1.6 1.6m11.6 11.6 1.6 1.6m-14.8 0 1.6-1.6M17.8 6.2l1.6-1.6"/></symbol>
+      <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 13A9 9 0 1 1 11 3a7.5 7.5 0 0 0 10 10Z"/></symbol>
+      <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.45"/><ellipse cx="12" cy="12" rx="4.1" ry="9.45"/><path d="M2.6 12h18.8"/></symbol>
+      <symbol id="i-notes" viewBox="0 0 24 24"><path d="M14 2.5H6.5a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V8L14 2.5Zm0 .5v4a1 1 0 0 0 1 1h4M8.5 12h7m-7 4.2h5"/></symbol>
+      <symbol id="i-ideas" viewBox="0 0 24 24"><path d="M9 17c-.3-1.8-1-2.1-2.1-3.4a6.55 6.55 0 1 1 10.2 0C16 15 15.4 15 15 17M9 18h6m-5 3.5h4M9 9a3 3 0 0 1 3-3"/></symbol>
+      <symbol id="i-code" viewBox="0 0 24 24"><path d="m17.5 6.8 5.2 5.2-5.2 5.2m-11 0L1.3 12l5.2-5.2M14.4 3l-4.8 18"/></symbol>
+      <symbol id="i-tick" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2.5"/><path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v9a1 1 0 0 0 1 1h1"/></symbol>
+      <symbol id="i-save" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M3 15v4q0 2 2 2h14q2 0 2-2v-4"/></symbol>
+      <symbol id="i-image" viewBox="0 0 24 24"><rect width="19" height="17" x="2.5" y="3.5" rx="2.5"/><circle cx="8" cy="9" r="2"/><path d="m21 14-4-4-10.5 10"/></symbol>
+      <symbol id="i-again" viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2 7M3 5v6h6"/></symbol>
+      <symbol id="i-privacy" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v1.5"/></symbol>
+      <symbol id="i-list" viewBox="0 0 24 24"><path d="M3 6h.5M8 6h13M3 12h.5M8 12h13M3 18h.5M8 18h13"/></symbol>
+      <symbol id="i-back" viewBox="0 0 24 24"><path d="M21 12H3m7-7-7 7 7 7"/></symbol>
+      <symbol id="i-add" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+    </defs>
+  </svg>
+  <header class="header">
+    <div class="wrap bar">
+      <a class="wordmark" href="#beranda" aria-label="NeXa"><img src="assets/nexa.svg" alt="" width="39" height="39">NeXa</a>
+      <nav id="navigation" aria-label="Utama" data-label="Main">
+        <a href="#beranda" data-en="Home">Beranda</a>
+        <a href="#fitur" data-en="Features">Fitur</a>
+        <a href="#paket" data-en="Plans">Paket</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="tools">
+        <label class="language"><svg class="icon globe" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><use href="#i-globe"/></svg><span id="locale" aria-hidden="true">ID</span><svg class="icon expand" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><use href="#i-expand"/></svg>
+          <select id="language" aria-label="Bahasa" data-label="Language"><option lang="id" value="id">Indonesia</option><option lang="en" value="en">English</option></select>
+        </label>
+        <button id="theme" aria-label="Tema terang"><svg class="icon sun" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><use href="#i-sun"/></svg><svg class="icon moon" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><use href="#i-moon"/></svg></button>
+        <button id="menu" aria-expanded="false" aria-controls="navigation" aria-label="Menu"><svg class="icon menu" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><use href="#i-menu"/></svg><svg class="icon close" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><use href="#i-close"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <div id="landing">
+      <section class="hero" aria-labelledby="slogan">
+        <div class="sky" aria-hidden="true"></div>
+        <div class="wrap stage">
+          <div class="intro">
+            <div class="eyebrow"><svg class="icon spark" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><use href="#i-spark"/></svg><span data-en="Personal AI assistant">Asisten AI personal</span></div>
+            <h1 id="slogan" lang="en">Intelligence,<br><span>Elevated.</span></h1>
+            <p data-en="Turn notes into plans, find fresh ideas and understand code in one conversation with NeXa.">Ringkas catatan, temukan ide, dan pahami kode lewat satu percakapan bersama NeXa.</p>
+            <div class="actions">
+              <a class="btn primary" href="#chat"><span data-en="Try NeXa">Coba NeXa</span><svg class="icon forward" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><use href="#i-forward"/></svg></a>
+              <a class="btn ghost" href="#fitur"><span data-en="See features">Lihat fitur</span><svg class="icon down" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><use href="#i-down"/></svg></a>
+            </div>
+          </div>
+          <div class="scenes" role="group" aria-label="Latar pemandangan" data-label="Landscape">
+            <span id="scene-name" class="sr" aria-live="polite"></span>
+            <button id="prev" aria-label="Latar sebelumnya" data-label="Previous scenery"><svg class="icon prev" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><use href="#i-prev"/></svg></button>
+            <div aria-hidden="true" class="meter"><span id="frame">01</span><i></i><span>03</span></div>
+            <button id="next" aria-label="Latar berikutnya" data-label="Next scenery"><svg class="icon next" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><use href="#i-next"/></svg></button>
+          </div>
+        </div>
+      </section>
+      <section class="wrap" id="fitur" aria-labelledby="feature-title">
+        <h2 class="sr" id="feature-title" data-en="Sample conversations">Contoh percakapan</h2>
+        <div class="cards">
+          <a href="#chat-ringkas" class="card notes">
+            <svg class="icon notes" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><use href="#i-notes"/></svg><svg class="icon open" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><use href="#i-open"/></svg>
+            <h3 data-en="Summarize notes">Ringkas catatan</h3>
+            <p data-en="Turn a meeting into a task list.">Susun tugas dari hasil rapat.</p>
+          </a>
+          <a href="#chat-ide" class="card ideas">
+            <svg class="icon ideas" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><use href="#i-ideas"/></svg><svg class="icon open" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><use href="#i-open"/></svg>
+            <h3 data-en="Explore ideas">Cari ide</h3>
+            <p data-en="Find a name for a coffee shop.">Beri nama kedai kopimu.</p>
+          </a>
+          <a href="#chat-kode" class="card code">
+            <svg class="icon code" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><use href="#i-code"/></svg><svg class="icon open" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><use href="#i-open"/></svg>
+            <h3 data-en="Understand code">Pahami kode</h3>
+            <p data-en="Explore JavaScript functions.">Pelajari fungsi JavaScript.</p>
+          </a>
+        </div>
+        <div class="block lab" id="ringkas">
+          <div class="info">
+            <div class="eyebrow"><svg class="icon list" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><use href="#i-list"/></svg><span data-en="Free tool">Alat gratis</span></div>
+            <h2 data-en="Find the key points.">Ambil inti catatanmu.</h2>
+            <p data-en="Paste your notes to extract up to three key sentences from the original text. No account or AI connection needed.">Tempel catatanmu untuk memilih hingga tiga kalimat penting dari teks asli. Tanpa akun atau koneksi AI.</p>
+            <div class="trust"><svg class="icon privacy" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><use href="#i-privacy"/></svg><span data-en="Text stays on your device.">Teks diproses di perangkatmu.</span></div>
+          </div>
+          <div class="pad">
+            <div class="row"><label for="source" data-en="Your notes">Catatanmu</label><button id="example" class="link" data-en="Use example">Pakai contoh</button></div>
+            <textarea id="source" rows="5" maxlength="10000" autocomplete="off" spellcheck="false" autocorrect="off" autocapitalize="off" aria-describedby="chars" placeholder="Tulis atau tempel catatan di sini…"></textarea>
+            <div class="row inputs"><span id="chars">0 / 10.000</span><button id="clear" class="link" data-en="Clear">Hapus</button><button class="btn primary" id="summarize"><span data-en="Summarize">Ringkas</span><svg class="icon forward" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><use href="#i-forward"/></svg></button></div>
+            <div class="feedback" role="status" id="feedback"></div>
+            <div id="result" hidden>
+              <h3 data-en="Key sentences">Kalimat inti</h3>
+              <ul id="summary"></ul>
+              <div class="row">
+                <button class="link" data-copy="summary"><svg class="icon copy" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><use href="#i-copy"/></svg><span data-en="Copy">Salin</span></button>
+                <button class="link" id="download"><svg class="icon save" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><use href="#i-save"/></svg><span data-en="Save .txt">Unduh .txt</span></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="paket" class="wrap block plans" aria-labelledby="access">
+        <div class="info">
+          <div class="eyebrow"><span data-en="NeXa plans">Paket NeXa</span></div>
+          <h2 id="access" data-en="Access that fits.">Akses sesuai kebutuhan.</h2>
+          <p data-en="Both plans are in development. Prices and quotas are not final. The web demo is free.">Dua pilihan ini masih dirancang. Harga dan kuota belum ditetapkan. Demo web ini gratis.</p>
+        </div>
+        <div class="offers">
+          <article><h3>Free</h3><p data-en="For everyday tasks.">Untuk kebutuhan sehari-hari.</p>
+            <ul><li><svg class="icon tick" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><use href="#i-tick"/></svg><span data-en="Basic chat allowance">Kuota chat dasar</span></li><li><svg class="icon tick" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><use href="#i-tick"/></svg><span data-en="No upfront payment">Tanpa isi saldo awal</span></li></ul>
+          </article>
+          <article><h3>Top-Up</h3><p data-en="Add credits as needed.">Isi kredit saat perlu.</p>
+            <ul><li><svg class="icon tick" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><use href="#i-tick"/></svg><span data-en="Additional models">Pilihan model tambahan</span></li><li><svg class="icon tick" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><use href="#i-tick"/></svg><span data-en="Upfront cost estimates">Estimasi biaya di awal</span></li></ul>
+          </article>
+        </div>
+      </section>
+      <section class="wrap block faq" id="faq" aria-labelledby="help">
+        <div class="info">
+          <div class="eyebrow">FAQ</div>
+          <h2 id="help" data-en="Common questions.">Pertanyaan umum.</h2>
+          <a class="link" href="mailto:hello@hainexa.com">hello@hainexa.com<svg class="icon open" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><use href="#i-open"/></svg></a>
+        </div>
+        <div class="accordion">
+            <details id="status"><summary><span data-en="What can I use today?">Apa yang sudah bisa digunakan?</span><svg class="icon add" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><use href="#i-add"/></svg></summary><p data-en="You can explore three sample conversations and summarize your own notes in your browser. Demo replies are prewritten, not live AI. Public AI, accounts and payments are not enabled here.">Kamu bisa menjelajahi tiga contoh percakapan dan meringkas catatan sendiri di browser. Balasan demo sudah disiapkan, bukan jawaban AI langsung. Layanan AI publik, akun, dan pembayaran belum aktif di sini.</p></details>
+            <details id="kenapa"><summary><span data-en="How is NeXa different from this summarizer?">Apa bedanya NeXa dengan peringkas di sini?</span><svg class="icon add" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><use href="#i-add"/></svg></summary><p data-en="NeXa is designed as an AI assistant for brainstorming, writing and learning. This page’s summarizer works without AI: it selects sentences from your original text based on recurring keywords and sentence order.">NeXa dirancang sebagai asisten AI untuk bertukar ide, menulis, dan belajar. Peringkas di halaman ini bekerja tanpa AI: alat ini memilih kalimat dari teks asli berdasarkan kata penting yang berulang dan urutan kalimat.</p></details>
+            <details id="gratis"><summary><span data-en="Is NeXa free?">Apakah NeXa gratis?</span><svg class="icon add" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><use href="#i-add"/></svg></summary><p data-en="The demo and summarizer are free and do not require an account. Basic access to NeXa is planned to be free. Quotas and credit pricing are not final.">Demo dan peringkas di sini gratis tanpa akun. Akses dasar NeXa direncanakan gratis. Kuota dan harga kredit tambahan belum ditetapkan.</p></details>
+            <details id="data"><summary><span data-en="Are my notes sent to a server?">Apakah catatanku dikirim ke server?</span><svg class="icon add" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><use href="#i-add"/></svg></summary><p data-en="No. Your browser does the work. This page does not send or store notes on a server. Use Clear to remove text and results. Files you download remain on your device.">Tidak. Peringkas bekerja di perangkatmu. Halaman ini tidak mengirim atau menyimpan catatan di server. Gunakan Hapus untuk membersihkan isian dan hasil. Salinan yang kamu unduh tetap ada di perangkatmu.</p></details>
+            <details id="model"><summary><span data-en="Which AI models are available?">Model AI apa yang tersedia?</span><svg class="icon add" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><use href="#i-add"/></svg></summary><p data-en="This demo does not use an AI model. Available models will be listed when the public service is ready. Always verify important information from AI.">Demo ini tidak memakai model AI. Daftar model akan diumumkan setelah layanan publik siap. Selalu periksa kembali informasi penting dari AI.</p></details>
+            <details id="tampilan"><summary><span data-en="Can I change the chat background?">Bagaimana cara mengganti latar chat?</span><svg class="icon add" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><use href="#i-add"/></svg></summary><p data-en="Choose a landscape using the arrows on the home page, then turn on Scenery in the demo. Use the theme icon at the top to switch between light and dark.">Pilih pemandangan dengan tombol panah di beranda, lalu aktifkan Latar di demo. Untuk mengubah tema terang atau gelap, gunakan ikon di bagian atas.</p></details>
+            <details id="unduh"><summary><span data-en="When can I download the Android app?">Kapan aplikasi Android bisa diunduh?</span><svg class="icon add" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><use href="#i-add"/></svg></summary><p data-en="The NeXa Android app is in development. An official download link will be available after the public release.">Aplikasi NeXa untuk Android masih dikembangkan. Tautan unduhan resmi akan tersedia setelah rilis publik.</p></details>
+        </div>
+      </section>
+    </div>
+    <section id="demo" class="wrap" hidden aria-labelledby="chat-title">
+      <div class="demo-heading">
+        <a href="#beranda" class="link"><svg class="icon back" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><use href="#i-back"/></svg><span data-en="Back">Kembali</span></a>
+        <h1 id="chat-title" tabindex="-1" data-en="NeXa demo">Demo NeXa</h1>
+        <button class="link" id="scenery" aria-pressed="false"><svg class="icon image" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><use href="#i-image"/></svg><span data-en="Scenery">Latar</span></button>
+      </div>
+      <div class="chat-panel">
+        <div class="chat-sidebar">
+          <h2 data-en="Conversations">Percakapan</h2>
+          <nav id="samples" aria-label="Pilih percakapan" data-label="Choose a conversation">
+            <a href="#chat-ringkas"><svg class="icon notes" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><use href="#i-notes"/></svg><span data-en="Summarize notes">Ringkas catatan</span></a>
+            <a href="#chat-ide"><svg class="icon ideas" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><use href="#i-ideas"/></svg><span data-en="Explore ideas">Cari ide</span></a>
+            <a href="#chat-kode"><svg class="icon code" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><use href="#i-code"/></svg><span data-en="Understand code">Pahami kode</span></a>
+          </nav>
+          <a class="link" href="#ringkas"><span data-en="Try your own notes">Ringkas teks sendiri</span><svg class="icon open" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><use href="#i-open"/></svg></a>
+        </div>
+        <div class="thread">
+          <p class="disclaimer" data-en="Sample chat with prewritten replies, not live AI.">Demo dengan balasan yang sudah disiapkan, tanpa koneksi AI.</p>
+          <div id="messages" role="log" aria-live="polite" tabindex="0" aria-label="Isi percakapan" data-label="Messages"></div>
+          <div class="composer">
+            <button id="follow" class="btn ghost"><span></span><svg class="icon forward" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><use href="#i-forward"/></svg></button>
+            <button id="again" class="link"><svg class="icon again" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><use href="#i-again"/></svg><span data-en="Replay">Ulangi</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div id="notice" role="status"></div>
+    <noscript>Aktifkan JavaScript untuk peringkas dan demo percakapan. Enable JavaScript to use the summarizer and chat demo.</noscript>
+  </main>
+  <footer class="foot">
+    <div class="wrap">
+      <span>© 2027 NeXa</span>
+      <nav aria-label="Informasi" data-label="Information">
+        <a href="#status">Status</a>
+        <a href="#unduh">Android</a>
+        <a href="privacy.html" data-en="Privacy">Privasi</a>
+        <a href="terms.html" data-en="Terms">Syarat</a>
+        <a href="mailto:hello@hainexa.com" data-en="Contact">Kontak</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
